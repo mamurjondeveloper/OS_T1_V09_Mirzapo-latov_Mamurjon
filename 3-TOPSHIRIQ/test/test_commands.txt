@@ -1,0 +1,12 @@
+# UzShell avtomatlashtirilgan test buyruqlari
+pwd
+sysinfo
+echo "Operatsion tizimlar 3-topshiriq" > /tmp/uzsh_test_out.txt
+echo "POSIX fork exec pipe dup2" >> /tmp/uzsh_test_out.txt
+cat < /tmp/uzsh_test_out.txt | grep POSIX | wc -l
+ls -1 | grep "\.c$" | sort
+sleep 1 &
+jobs
+sleep 2
+jobs
+exit 0
