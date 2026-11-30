@@ -1,0 +1,24 @@
+# Ignore all Unreal Engine binary, cache, and large content/asset directories
+Binaries/
+Build/
+Content/
+DerivedDataCache/
+Intermediate/
+Packaged/
+Saved/
+ArtistHandoff_HeroV2/
+Cast_V3_Assets/
+.vscode/
+.vs/
+*.sln
+*.xcworkspace
+*.xcodeproj
+*.code-workspace
+*.log
+*.pdb
+*.so
+*.dll
+*.exe
+*.uasset
+*.umap
+.ignore
